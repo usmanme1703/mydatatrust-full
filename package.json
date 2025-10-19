@@ -1,6 +1,9 @@
 {
   "name": "mydatatrust-full",
   "version": "0.1.0",
+    "engines": {
+    "node": "18.x"
+  },
   "private": true,
   "scripts": {
     "start": "node server/index.js",
